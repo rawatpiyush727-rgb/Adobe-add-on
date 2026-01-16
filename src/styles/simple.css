@@ -1,0 +1,34 @@
+/* Minimal styles for Adobe Express add-on UI */
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.list-item {
+  padding: 8px;
+  margin-bottom: 4px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.list-item.selected {
+  background-color: #e3f2fd;
+  border-color: #2196f3;
+}
+
+.marker {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #2196f3;
+  border: 2px solid #fff;
+  cursor: pointer;
+}
+
+.marker.selected {
+  background-color: #ff5722;
+  transform: scale(1.3);
+}
